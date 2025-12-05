@@ -67,7 +67,7 @@ DB_NAME=pemanggilan
 JWT_SECRET=your_jwt_secret
 CORS_ORIGIN=http://localhost:3000
 NODE_ENV=development
-PORT=8080
+PORT=5000
 ```
 
 **Penjelasan:**
